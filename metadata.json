@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI 2.0",
+  "description": "Multi-layer phishing detection engine, real-time threat intelligence aggregator, forensic investigator guidance system, and PDF security reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
